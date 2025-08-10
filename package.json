@@ -1,0 +1,19 @@
+{
+  "name": "criptography-cli",
+  "version": "1.0.0",
+  "description": "CLI para operaciones criptográficas con SHA256, Keccak256, AES y RSA",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js",
+    "help": "node index.js --help"
+  },
+  "keywords": ["criptography", "crypto", "sha256", "keccak256", "aes", "rsa", "cli"],
+  "author": "Edison Inc",
+  "license": "MIT",
+  "dependencies": {
+    "crypto": "^1.0.1",
+    "fs": "^0.0.1-security"
+  }
+}

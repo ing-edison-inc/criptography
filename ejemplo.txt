@@ -1,0 +1,7 @@
+Este es un archivo de ejemplo para probar la funcionalidad de hash SHA256.
+Contiene texto en español con caracteres especiales: áéíóúñ
+También incluye números: 1234567890
+Y símbolos: !@#$%^&*()_+-=[]{}|;:,.<>?
+
+El hash SHA256 de este archivo debería ser único y reproducible.
+Esta funcionalidad es útil para verificar la integridad de archivos.
